@@ -1,0 +1,5 @@
+{
+    "serverPort" : 3001,
+    "dbUrl": "mongodb+srv://azatabdykalli_db_user:rjGaQDBIIrPzKK5n@shanrak.mjv9fcw.mongodb.net/?appName=shanrak",
+    "secretKey" : "mern-secret-key"
+}
